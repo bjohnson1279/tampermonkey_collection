@@ -112,3 +112,5 @@ patch_*.sh
 *.patch
 patch.diff
 *.timestamp-*.mjs
+pnpm-lock.yaml
+pnpm-workspace.yaml
